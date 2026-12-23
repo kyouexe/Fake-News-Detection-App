@@ -1,4 +1,4 @@
-# 📰 Fake News Detector: An NLP-Powered Web App
+# 📰 FakeCheck: A Fake News Detector: An NLP-Powered Web App
 
 This **Streamlit** web application uses a **pre-trained machine learning model** and **Natural Language Processing (NLP)** techniques to classify news articles as either **Real** or **Fake**. Combat misinformation with a simple, interactive tool! 
 
